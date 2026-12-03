@@ -1,28 +1,31 @@
-# Lantern — Interactive Invitation Demo
+# Gather & Glow — Animated Invitation Demo
 
-A free, static website demo for an original animated digital wedding invitation. It has a lantern-lighting opening, a curtain reveal, sample invitation details, a copyable share link, and an RSVP interaction that runs locally in the browser.
+A responsive, static website prototype for an original digital invitation collection. It includes a landing page, six selectable animated invitation designs, category filters, guest-facing share links, and a demo RSVP interaction.
 
-## Run the demo
+## Preview locally
 
-Open `index.html` in a modern browser. No build tools or installation are required. For the clipboard button to work reliably, use HTTPS or localhost (for example, GitHub Pages or Vercel).
+Open `index.html` in a modern browser. No installation or build tools are required. For clipboard sharing, serve over HTTPS or localhost. You can also use VS Code Live Server if it is already installed.
 
-## Put it online for free
+## Publish free with GitHub Pages
 
-### GitHub Pages
-
-1. Open this repository's **Settings → Pages**.
+1. Open **Settings → Pages** in this repository.
 2. Under **Build and deployment**, choose **Deploy from a branch**.
 3. Select `main` and `/ (root)`, then save.
-4. After GitHub Pages publishes the site, use the displayed URL. The invitation's **Copy invitation link** button adds `#invite` so guests land on the opened invite.
+4. Open the published Pages URL. It is usually `https://nikunj-nick.github.io/client-code/` after Pages is enabled and its first deployment finishes.
 
-### Vercel
+## Try the templates
 
-Import this GitHub repository into Vercel and deploy it as a static site. No build command is needed; the output directory is the repository root.
+Use **Explore designs** or scroll to the collection. Pick a category filter, then choose **Preview design** (opens the guest view) or **Personalize** (opens the same template with its introduction first). Each invitation page can be shared using **Share invitation**. Guest details are carried in the share URL, so this is a front-end demonstration only.
 
-## Customize the demo
+Included original designs:
 
-Edit the sample names, date, and venue in `index.html`. Colors, typography, and animation are in `styles.css`; interaction logic is in `script.js`.
+- Noor — lantern light and an arch
+- The Garden — botanical greens
+- Celeste — evening stars
+- Soleil — warm terracotta
+- Forma — minimal neutral paper
+- The Blue Hour — midnight blue and gold
 
-## Demo limitations
+## Demo limitations and next steps
 
-This is a front-end prototype. RSVP responses are not saved or sent to the hosts, and there is no checkout, account system, template editor, or database yet. Those features need a backend before using this for real customer events. The visuals are an original design inspired by the general idea of an interactive invitation, not a reproduction of another site's artwork or source code.
+The sample names, date, venue, and details are currently demo content. The RSVP form only displays a confirmation in the browser; it does not save responses or notify hosts. There is no checkout, customer dashboard, editing form, database, or production hosting configured. Before selling templates or collecting real guest information, connect a secure backend/payment provider and add privacy, consent, and retention controls. The invitation illustrations are made with CSS shapes and typography rather than copied artwork from the referenced site.
