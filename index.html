@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c1a">
+  <meta name="description" content="An interactive, shareable wedding invitation demo with a glowing lantern and a little moment of wonder.">
+  <title>A Wedding Invitation — Lantern Demo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="experience" id="experience">
+    <div class="sky" aria-hidden="true"><span class="moon"></span><span class="star star-1">✦</span><span class="star star-2">·</span><span class="star star-3">✧</span><span class="star star-4">·</span><span class="star star-5">✦</span></div>
+    <div class="arch arch-back" aria-hidden="true"></div>
+    <div class="arch arch-front" aria-hidden="true"></div>
+    <div class="foliage foliage-left" aria-hidden="true">❧</div>
+    <div class="foliage foliage-right" aria-hidden="true">❧</div>
+
+    <section class="intro" id="intro" aria-labelledby="intro-title">
+      <p class="eyebrow">A little invitation</p>
+      <h1 id="intro-title">A night to<br><em>remember</em></h1>
+      <p class="intro-copy">A celebration is waiting<br>just beyond the light.</p>
+      <button class="lantern-button" id="open-invite" type="button" aria-label="Light the lantern and open the invitation">
+        <span class="button-halo"></span>
+        <span class="lantern" aria-hidden="true"><span class="lantern-top"></span><span class="lantern-handle"></span><span class="lantern-glass"><span class="flame"></span></span><span class="lantern-base"></span></span>
+        <span class="tap-label">Light the lantern</span>
+      </button>
+      <p class="hint">Tap the lantern to begin</p>
+    </section>
+
+    <section class="invitation" id="invitation" aria-labelledby="couple-names" aria-hidden="true">
+      <div class="invite-card">
+        <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="eyebrow">Together with their families</p>
+        <h2 id="couple-names">Amina <span>&amp;</span> Zayn</h2>
+        <p class="invite-message">joyfully invite you to celebrate<br>their wedding</p>
+        <div class="rule"><span>✦</span></div>
+        <p class="date">Saturday <b>·</b> 18 October 2026</p>
+        <p class="venue">The Garden Pavilion<br><span>12 Crescent Lane · London</span></p>
+        <p class="time">Ceremony at 4:30 in the afternoon</p>
+        <div class="invite-actions">
+          <button class="action-button primary" id="rsvp-open" type="button">Kindly RSVP</button>
+          <button class="action-button" id="share-link" type="button">Copy invitation link</button>
+        </div>
+        <p class="demo-note">Demo invitation · details are sample content</p>
+      </div>
+    </section>
+    <div class="curtain curtain-left" aria-hidden="true"></div><div class="curtain curtain-right" aria-hidden="true"></div>
+    <footer class="credit">An original interactive invitation demo <span>✦</span></footer>
+  </main>
+
+  <dialog class="rsvp-dialog" id="rsvp-dialog" aria-labelledby="rsvp-title">
+    <form method="dialog" class="dialog-close-form"><button class="close-button" aria-label="Close RSVP form">×</button></form>
+    <p class="eyebrow">We would love to see you</p>
+    <h2 id="rsvp-title">Will you join us?</h2>
+    <form id="rsvp-form">
+      <label for="guest-name">Your name</label><input id="guest-name" name="name" autocomplete="name" required placeholder="Name">
+      <label for="guest-answer">Your response</label><select id="guest-answer" name="answer"><option value="joyfully accepts">Joyfully accepts</option><option value="regretfully declines">Regretfully declines</option></select>
+      <button class="action-button primary submit-button" type="submit">Send response</button>
+    </form>
+    <p class="demo-note">This demo shows a confirmation on this device only.</p>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
