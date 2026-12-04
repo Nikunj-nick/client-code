@@ -1,31 +1,22 @@
-# Gather & Glow — Animated Invitation Demo
+# Shubh — Hindu Wedding Invitation Demo
 
-A responsive, static website prototype for an original digital invitation collection. It includes a landing page, six selectable animated invitation designs, category filters, guest-facing share links, and a demo RSVP interaction.
+An original responsive concept site for Hindu wedding invitations, with six distinct visual themes, animated guest-facing invitation pages, template filtering, share links, a demo RSVP form, and optional procedurally generated ambient tones.
 
-## Preview locally
+## Preview
 
-Open `index.html` in a modern browser. No installation or build tools are required. For clipboard sharing, serve over HTTPS or localhost. You can also use VS Code Live Server if it is already installed.
+Open `index.html` in a modern browser. No build tools or installation are required. For share links and clipboard access, use HTTPS or localhost. GitHub Pages instructions are in repository Settings → Pages: deploy `main` from the repository root.
 
-## Publish free with GitHub Pages
+## Six original themes
 
-1. Open **Settings → Pages** in this repository.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select `main` and `/ (root)`, then save.
-4. Open the published Pages URL. It is usually `https://nikunj-nick.github.io/client-code/` after Pages is enabled and its first deployment finishes.
+- **Shubh Aarambh** — vermilion, gold, mandap and diya glow
+- **Phoolon Ki Shaam** — marigold garden palette
+- **Chaandni** — indigo and moonlit pearl
+- **Haldi & Saffron** — warm sunshine shades
+- **Gulabi** — contemporary blush garden
+- **Mayura** — peacock teal and jewel tones
 
-## Try the templates
+Select **Preview design** to open the invitation reveal, or **Open sample** to see it before the reveal. On the guest page, use **Share invitation** to copy a URL with sample event details. The music controls are opt-in and synthesize a gentle ambient drone and bell tones in the browser; no music file or third-party track is used. Browsers require a user gesture before audio can play.
 
-Use **Explore designs** or scroll to the collection. Pick a category filter, then choose **Preview design** (opens the guest view) or **Personalize** (opens the same template with its introduction first). Each invitation page can be shared using **Share invitation**. Guest details are carried in the share URL, so this is a front-end demonstration only.
+## Demo limitations
 
-Included original designs:
-
-- Noor — lantern light and an arch
-- The Garden — botanical greens
-- Celeste — evening stars
-- Soleil — warm terracotta
-- Forma — minimal neutral paper
-- The Blue Hour — midnight blue and gold
-
-## Demo limitations and next steps
-
-The sample names, date, venue, and details are currently demo content. The RSVP form only displays a confirmation in the browser; it does not save responses or notify hosts. There is no checkout, customer dashboard, editing form, database, or production hosting configured. Before selling templates or collecting real guest information, connect a secure backend/payment provider and add privacy, consent, and retention controls. The invitation illustrations are made with CSS shapes and typography rather than copied artwork from the referenced site.
+This is a front-end demo. Names and event details are sample content; the customization form, checkout, customer accounts, and persistent RSVP storage are not implemented. RSVP submissions only show a local confirmation. Do not use it to collect real guest responses until a backend, privacy notice, and data handling are added. Cultural motifs are original CSS illustrations and should be reviewed with the couple/family for their specific traditions and preferences.
